@@ -1,0 +1,19 @@
+default_context: mainnet
+
+contexts:
+  mainnet:
+    portal: walrus.site
+    # Walrus Mainnet IDs
+    package: 0x26eb7ee8688da02c5f671679524e379f0b837a12f1d1d799f255b7eea260ad27
+    staking_object: 0x10b9d30c28448939ce6c4d6c6e0ffce4a7f8a4ada8248bdad09ef8b70e4a3904
+    general:
+      rpc_url: "https://fullnode.mainnet.sui.io:443"
+      wallet: "/home/servilius/.sui/sui_config/client.yaml"
+      wallet_env: mainnet
+      walrus_context: mainnet
+      walrus_binary: walrus
+      walrus_config: "/home/servilius/.config/walrus/client_config.yaml"
+
+sites:
+  - name: anattavm-prod
+    path: .

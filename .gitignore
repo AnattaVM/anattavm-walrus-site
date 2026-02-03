@@ -1,0 +1,12 @@
+# Walrus Site Resources (contains Object IDs)
+ws-resources.json
+ws-resources.testnet.json
+
+# Sui/Walrus local configs
+*.yaml.bak
+.env
+.DS_Store
+
+# Temporary files
+node_modules/
+build/
